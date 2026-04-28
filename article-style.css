@@ -1,0 +1,140 @@
+:root {
+    --text-color: #1a1a1a;
+    --muted-color: #666;
+    --accent-red: #e63946;
+    --bg-color: #fff;
+    --border-color: #eee;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0;
+    background-color: var(--bg-color);
+}
+
+/* Navigatie */
+.article-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 5%;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.9rem;
+}
+
+.back-button {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.brand-name {
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+/* Header */
+.main-article {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.article-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.category-label {
+    color: var(--accent-red);
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.intro {
+    font-size: 1.25rem;
+    color: var(--muted-color);
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+.meta-info {
+    font-size: 0.9rem;
+    color: var(--muted-color);
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+}
+
+.author {
+    font-weight: 600;
+    color: var(--text-color);
+    margin-right: 15px;
+}
+
+/* Afbeelding */
+.featured-image {
+    margin: 40px -100px; /* Steekt iets uit voor dynamiek */
+}
+
+.featured-image img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+figcaption {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--muted-color);
+    margin-top: 10px;
+}
+
+/* Content */
+.content p {
+    font-size: 1.15rem;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+blockquote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    border-left: 4px solid var(--accent-red);
+    padding-left: 30px;
+    margin: 50px 0;
+    font-style: italic;
+}
+
+blockquote cite {
+    display: block;
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    margin-top: 10px;
+    color: var(--muted-color);
+}
+
+.author-bio {
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid var(--border-color);
+    font-size: 1rem;
+}
+
+/* Mobiel */
+@media (max-width: 1000px) {
+    .featured-image {
+        margin: 40px 0;
+    }
+    h1 {
+        font-size: 2.2rem;
+    }
+}
